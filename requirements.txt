@@ -1,0 +1,7 @@
+langchain
+langchain-community
+pypdf
+faiss-cpu
+streamlit
+python-dotenv
+sentence-transformers
